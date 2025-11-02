@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IronPixel</title>
+<style>
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: "Segoe UI", Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* ---------- Hero ---------- */
+#hero {
+  background: linear-gradient(45deg, #5500ff, #ff0044);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  animation: gradientShift 8s ease infinite alternate;
+}
+@keyframes gradientShift {
+  0% {background: linear-gradient(45deg,#5500ff,#ff0044);}
+  100% {background: linear-gradient(45deg,#ff0044,#5500ff);}
+}
+.hero-content h1 {
+  font-size: 3.5em;
+  text-shadow: 0 0 20px #000;
+}
+.hero-content p {
+  font-size: 1.3em;
+  margin: 20px 0 40px;
+}
+.hero-content button {
+  background: #000;
+  color: #ff0044;
+  border: 2px solid #ff0044;
+  padding: 12px 25px;
+  font-size: 1.1em;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.hero-content button:hover {
+  background: #ff0044;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* ---------- About ---------- */
+#about {
+  background:#0d0d0d;
+  padding:80px 20px;
+  text-align:center;
+}
+#about h2 {
+  color:#ff0044;
+  font-size:2.3em;
+  margin-bottom:25px;
+}
+#about p {
+  color:#ccc;
+  max-width:700px;
+  margin:auto;
+  font-size:1.1em;
+  line-height:1.6em;
+}
+.skills {
+  margin-top:40px;
+}
+.skills span {
+  display:inline-block;
+  background:#111;
+  color:#ff0044;
+  border:1px solid #5500ff;
+  border-radius:8px;
+  padding:10px 18px;
+  margin:8px;
+  transition:0.3s;
+}
+.skills span:hover {
+  background:#ff0044;
+  color:#fff;
+  transform:scale(1.1);
+}
+
+/* ---------- Pricing ---------- */
+#pricing {
+  padding:60px 20px;
+  background:#000;
+  text-align:center;
+}
+#pricing h2 {
+  color:#ff0044;
+  font-size:2.5em;
+  margin-bottom:40px;
+  text-shadow:0 0 15px #ff0044;
+  animation: glowPulse 3s infinite alternate;
+}
+@keyframes glowPulse {
+  0% {text-shadow:0 0 10px #ff0044;}
+  100% {text-shadow:0 0 25px #5500ff;}
+}
+.price-wrapper {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:30px;
+}
+.price-box {
+  background:#111;
+  border:2px solid #5500ff;
+  border-radius:12px;
+  width:260px;
+  padding:30px 20px;
+  transition:transform .4s, box-shadow .4s, border-color .4s;
+  box-shadow:0 0 20px rgba(85,0,255,.3);
+}
+.price-box:hover {
+  transform:scale(1.08);
+  border-color:#ff0044;
+  box-shadow:0 0 40px rgba(255,0,68,.6);
+}
+.price-box h3 {
+  color:#ff0044;
+  margin-bottom:10px;
+  font-size:1.5em;
+}
+.price-box .price {
+  font-size:2.3em;
+  font-weight:bold;
+  color:#fff;
+  margin:10px 0 20px;
+}
+.price-box .desc {
+  color:#ccc;
+  font-size:1em;
+  line-height:1.5em;
+}
+.mid {
+  border-color:#ff0044;
+  box-shadow:0 0 30px rgba(255,0,68,.6);
+}
+.elite {
+  border-color:#ffaa00;
+  box-shadow:0 0 40px rgba(255,170,0,.7);
+}
+
+/* ---------- Booking ---------- */
+#appointments {
+  text-align:center;
+  padding:50px 20px;
+  background:#0d0d0d;
+}
+#appointments h2 {
+  color:#ff0044;
+  font-size:2.2em;
+  margin-bottom:20px;
+}
+#appointments p {
+  color:#ccc;
+  margin-bottom:20px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background:#000;
+  color:#666;
+  text-align:center;
+  padding:20px;
+  border-top:1px solid #222;
+  font-size:0.9em;
+}
+footer p:hover {
+  color:#ff0044;
+  transition:0.4s;
+}
+</style>
+</head>
+
+<body>
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-content">
+      <h1>🔥 IronPixel</h1>
+      <p>I build bold, fast, and animated websites that stand out.</p>
+      <button onclick="document.getElementById('appointments').scrollIntoView({behavior:'smooth'})">Book a Project</button>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About IronPixel</h2>
+    <p>IronPixel is the creative space of <strong>Jayden Gibson</strong> — a developer who mixes design, animation, and code into one bold style.
+    Every project I build runs fast, looks sharp, and feels alive.</p>
+    <div class="skills">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI Design</span><span>Animation</span>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing">
+    <h2>💎 IronPixel Pricing</h2>
+    <div class="price-wrapper">
+      <div class="price-box">
+        <h3>Good Website</h3>
+        <p class="price">$50</p>
+        <p class="desc">Clean, simple one-page site.<br>Fast and functional.</p>
+      </div>
+      <div class="price-box mid">
+        <h3>Premium Website</h3>
+        <p class="price">$200</p>
+        <p class="desc">Multi-page site with animations,<br>responsive layout & style.</p>
+      </div>
+      <div class="price-box elite">
+        <h3>Platinum Website</h3>
+        <p class="price">$500</p>
+        <p class="desc">Full custom design, animations,<br>advanced features & polish.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section id="appointments">
+    <h2>Book an Appointment</h2>
+    <p>Select a time that works for you — you'll get a confirmation email instantly.</p>
+    <iframe src="https://koalendar.com/e/iornpixel"
+            width="100%" height="700" frameborder="0"
+            style="border:none;max-width:800px;margin:auto;display:block;"></iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 IronPixel | Built and coded by Jayden Gibson</p>
+  </footer>
+</body>
+</html> <!-- Thank You / Payment Section -->
+<section id="payment-complete" style="background:#0a0a0a;padding:60px 20px;text-align:center;">
+  <h2 style="color:#ff0044;font-size:2.5em;margin-bottom:15px;text-shadow:0 0 20px #5500ff;">
+    ✅ Payment Confirmed
+  </h2>
+  <p style="color:#ccc;font-size:1.1em;max-width:700px;margin:auto;">
+    Thank you for supporting <strong>IronPixel</strong>!  
+    Your payment has been received. Your project spot is now locked in.  
+    If you haven’t sent payment yet, you can do so below 👇
+  </p>
+
+  <!-- Cash App link -->
+  <div style="margin-top:40px;">
+    <a href="https://cash.app/$jayboy76796" target="_blank" rel="noopener noreferrer" class="cash-btn">
+      💸 Pay on Cash App — $jayboy76796
+    </a>
+  </div>
+
+  <!-- Optional QR Code -->
+  <div style="margin-top:25px;">
+    <img src="/images/cash-qr.png" alt="Cash App QR" 
+         style="max-width:200px;border-radius:12px;border:3px solid #111;box-shadow:0 0 40px rgba(255,0,68,0.3);">
+    <p style="color:#999;font-size:0.9em;margin-top:8px;">Scan with Cash App if you haven’t paid yet</p>
+  </div>
+
+  <style>
+    .cash-btn {
+      display:inline-block;
+      background: linear-gradient(45deg,#5500ff,#ff0044);
+      color:#fff;
+      padding:14px 28px;
+      font-size:1.1em;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:700;
+      box-shadow:0 10px 30px rgba(85,0,255,0.25);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .cash-btn:hover {
+      transform: translateY(-5px) scale(1.05);
+      box-shadow:0 20px 60px rgba(255,0,68,0.4);
+    }
+  </style>
+</section>
+    
+  </body>
+  
+</html>
